@@ -9,7 +9,7 @@ RISE-CK, FiveM için geliştirilmiş, güçlü ve kullanıcı dostu bir script s
 ## 🚀 Özellikler
 
 - 🎨 **Gelişmiş arayüz tasarımı (CSS + HTML)**
-- ⚙️ Rol yapma sunucularına özel optimize edilmiş sistem
+- ⚙️ Discord profil fotorafları görmek istiyoranız **server_config** içini doldurmayı unutmayın  **İsteğe Bağlıdır**
 - 🧩 Kolay kurulum ve yapılandırma
 - 🔄 Sürekli güncellenen altyapı
 - 🧠 Kullanıcı dostu ve anlaşılır kod yapısı
@@ -40,7 +40,7 @@ RISE-CK, FiveM için geliştirilmiş, güçlü ve kullanıcı dostu bir script s
 🔗 **RISE-CK Core sistemine [buradan ulaşabilirsiniz](https://risedevelopment.tebex.io/package/6628767)**
 
 > Bu scriptin tam potansiyelinden yararlanmak için Rise-Core sistemini kullanmanız önerilir.  
-FREE Sistemdir sonrası güncellemeler ve destek Discord üzerinden sağlanmaktadır.
+FREE Sistem Değildir sonrası güncellemeler ve destek Discord üzerinden sağlanmaktadır.
 
 ---
 
